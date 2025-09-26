@@ -1,0 +1,78 @@
+/* ini buat ngatur seluruh halaman */
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f3f3;
+  margin: 0;
+  padding: 20px;
+}
+
+/* ini ngatur area header */
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* ngatur teks h1 di header */
+header h1 {
+  font-size: 28px;
+  margin: 0;
+}
+
+/* ini buat ngatur setiap catatan */
+.note {
+  background: #f7f4f4;
+  border-radius: 12px;
+  padding: 20px;
+  max-width: 600px; 
+  margin: 20px auto;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* ngatur judul h2 */
+.note h2 {
+  margin-top: 5px;
+  font-size: 20px;
+}
+
+/* ngatur gambar di catatan */
+.note img {
+  width: 100%;
+  border-radius: 8px;
+  margin: 15px 0;
+}
+
+.note video {
+  width: 100%;
+  border-radius: 8px;
+  margin: 15px 0;
+}
+
+.note h3{
+  width: 100%;
+  border-radius: 8px;
+  margin: 15px 0;
+}
+
+
+/* ngatur tulisan tanggal */
+.tanggal {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+/* emoji */
+.mood {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+  h4 {
+  text-align: center; 
+}
+
+h4 a {
+  margin: 0 15px;
+  text-decoration: none; 
+  color: black; 
+}
